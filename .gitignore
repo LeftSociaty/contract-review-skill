@@ -1,0 +1,21 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 测试输出
+test_output/
+
+# 二进制报告文件（仅保留示例的 md 和 txt）
+# 取消注释以排除 docx 示例
+# example_report.docx
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
